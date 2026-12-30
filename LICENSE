@@ -1,0 +1,46 @@
+PreventCVD
+Personal Use License
+
+Copyright (c) 2026 Dr. Fardows Salim, MD / Sparx Foundation
+All rights reserved.
+
+1. WHAT YOU MAY DO
+You may view, download, run and modify this software for your own personal,
+non-commercial use, such as learning or evaluating it.
+
+2. WHAT NEEDS WRITTEN PERMISSION
+You may not do any of the following without written permission from the
+copyright holder:
+
+  - use the software for any commercial purpose
+  - use it in or for a business, clinic, hospital or other organization
+  - sell, license, host or offer it, or anything based on it, to others
+  - publish or distribute copies or modified versions of it
+
+3. COMMERCIAL USE
+To ask about commercial or organizational use, contact Dr. Fardows Salim, MD.
+Open an issue at https://github.com/jennah123MN/Clinical-Decision-Tools
+
+4. NOTICES
+Keep this license and the copyright notice with every copy you make.
+These permissions end if you break these terms.
+
+5. THIRD-PARTY SOFTWARE
+Some files come from other projects and stay under their own licenses, which
+this license does not limit. See THIRD_PARTY_NOTICES.md.
+
+CLINICAL DISCLAIMER
+-------------------
+This software is provided for clinical decision support. It is NOT a substitute
+for professional medical judgment. Prescribers remain fully responsible for all
+treatment decisions. The software's recommendations are informational only and
+may not apply to every patient situation. This tool has not been cleared or
+approved by the FDA as a medical device.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

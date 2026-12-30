@@ -1,0 +1,54 @@
+{
+  "_comment": "SMART on FHIR app manifest for PreventCVD HTN Calculator. Deploy this file at /.well-known/smart-configuration on the domain that serves index.html. EHR registration flows read this to auto-discover the app's capabilities and required scopes.",
+
+  "issuer": "https://fhir.epic.com/interconnect-fhir-oauth/api/FHIR/R4",
+
+  "authorization_endpoint": "https://fhir.epic.com/interconnect-fhir-oauth/oauth2/authorize",
+  "token_endpoint": "https://fhir.epic.com/interconnect-fhir-oauth/oauth2/token",
+  "introspection_endpoint": "https://fhir.epic.com/interconnect-fhir-oauth/oauth2/introspect",
+  "revocation_endpoint": "https://fhir.epic.com/interconnect-fhir-oauth/oauth2/revoke",
+
+  "scopes_supported": [
+    "launch",
+    "launch/patient",
+    "openid",
+    "fhirUser",
+    "profile",
+    "offline_access",
+    "patient/Patient.read",
+    "patient/Observation.read",
+    "patient/MedicationRequest.read",
+    "patient/Condition.read",
+    "patient/AllergyIntolerance.read",
+    "patient/AllergyIntolerance.rs",
+    "user/AllergyIntolerance.read",
+    "user/AllergyIntolerance.rs",
+    "patient/DocumentReference.write"
+  ],
+
+  "response_types_supported": ["code"],
+  "grant_types_supported": ["authorization_code", "refresh_token"],
+  "token_endpoint_auth_methods_supported": ["none"],
+  "code_challenge_methods_supported": ["S256"],
+
+  "capabilities": [
+    "launch-ehr",
+    "launch-standalone",
+    "client-public",
+    "sso-openid-connect",
+    "context-ehr-patient",
+    "context-standalone-patient",
+    "permission-patient",
+    "permission-offline"
+  ],
+
+  "app": {
+    "name": "PreventCVD HTN Calculator",
+    "description": "Clinical decision support for hypertension management per 2025 AHA/ACC guidelines. Reads patient vitals, labs, conditions, medications, and allergies; recommends medication titration with lab-safety gates; writes back a DocumentReference with the generated plan.",
+    "launch_url": "https://YOUR_HOST/",
+    "redirect_uris": ["https://YOUR_HOST/"],
+    "fhir_versions_supported": ["4.0.1"],
+    "documentation_url": "https://YOUR_HOST/README.md",
+    "contacts": ["admin@sparxfoundation.org"]
+  }
+}
